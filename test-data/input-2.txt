@@ -1,0 +1,3 @@
+GT4500  # invalid input
+TORPEDO,ALL  # uninitialized ship
+INVALID  # invalid command

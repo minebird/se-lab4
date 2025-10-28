@@ -1,0 +1,5 @@
+GT4500,2,1,2,0
+TORPEDO,SINGLE  # try to fire from the first one, failure
+TORPEDO,SINGLE  # try to fire from the second one, success
+TORPEDO,ALL  # fire from both, success because there is one left
+TORPEDO,ALL  # try to fire from both, one fails the other is empty
