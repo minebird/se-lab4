@@ -1,0 +1,6 @@
+GT4500,1,0,1,1
+TORPEDO,ALL  # firing at least one results in a success even if the other fails
+GT4500,1,0,1,0
+TORPEDO,SINGLE  # firing one
+TORPEDO,ALL  # firing at least one results in a success even if the other is empty
+TORPEDO,SINGLE  # both are empty

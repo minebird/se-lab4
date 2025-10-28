@@ -1,0 +1,8 @@
+GT4500,10,1,10,1  
+TORPEDO,ALL  # both of them fails resulting in failure
+GT4500,10,0,10,0
+TORPEDO,SINGLE  # firing one from the first one
+TORPEDO,SINGLE  # firing one from the second one
+GT4500,0,0,0,0
+TORPEDO,SINGLE  # both are empty by default, fail
+TORPEDO,ALL  # both are empty by default, fail
